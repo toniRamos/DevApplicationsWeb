@@ -21,6 +21,10 @@ export interface Game {
   downloads: string;
   /** Google Play rating snapshot, only where it is shown on the page. */
   rating?: { value: number; count: number };
+  /** App Store id (apps.apple.com/app/id<…>), only once the iOS app is live: the page then links it too. */
+  appStoreId?: string;
+  /** On its way to the App Store (sent to Apple, not live yet): the page says "coming soon" without a link. */
+  iosSoon?: boolean;
   title: Record<Lang, string>;
   short: Record<Lang, string>;
   shots: Screenshot[];
@@ -29,6 +33,7 @@ export interface Game {
 export const games: Game[] = [
   {
     slug: 'popcorn-cascade',
+    iosSoon: true,
     packageId: 'com.devapplications.popcorncascade',
     category: 'idle',
     released: '2026-11-22',
@@ -47,6 +52,7 @@ export const games: Game[] = [
   },
   {
     slug: 'firework-cascade',
+    iosSoon: true,
     packageId: 'com.devapplications.fireworkcascade',
     category: 'idle',
     released: '2026-11-06',
@@ -65,6 +71,7 @@ export const games: Game[] = [
   },
   {
     slug: 'farkle',
+    iosSoon: true,
     packageId: 'com.devapplications.farkle',
     category: 'board',
     released: '2026-10-16',
@@ -83,6 +90,7 @@ export const games: Game[] = [
   },
   {
     slug: 'bridges',
+    iosSoon: true,
     packageId: 'com.devapplications.puenteslogicos',
     category: 'puzzle',
     released: '2026-10-16',
@@ -101,6 +109,7 @@ export const games: Game[] = [
   },
   {
     slug: '15-puzzle',
+    iosSoon: true,
     packageId: 'com.devapplications.puzzle15',
     category: 'puzzle',
     released: '2026-10-16',
@@ -119,6 +128,7 @@ export const games: Game[] = [
   },
   {
     slug: 'marble-solitaire',
+    iosSoon: true,
     packageId: 'com.devapplications.senku',
     category: 'puzzle',
     released: '2026-10-16',
@@ -155,6 +165,7 @@ export const games: Game[] = [
   },
   {
     slug: 'tents-and-trees',
+    iosSoon: true,
     packageId: 'com.devapplications.tentsandtrees',
     category: 'puzzle',
     released: '2026-10-06',
@@ -173,6 +184,7 @@ export const games: Game[] = [
   },
   {
     slug: 'killer-sudoku',
+    iosSoon: true,
     packageId: 'com.devapplications.killersudoku',
     category: 'puzzle',
     released: '2026-10-06',
@@ -209,6 +221,7 @@ export const games: Game[] = [
   },
   {
     slug: 'shut-the-box',
+    iosSoon: true,
     packageId: 'com.devapplications.shutthebox',
     category: 'board',
     released: '2026-09-22',
@@ -281,6 +294,7 @@ export const games: Game[] = [
   },
   {
     slug: 'mancala',
+    iosSoon: true,
     packageId: 'com.devapplications.mancala',
     category: 'board',
     released: '2026-09-06',
@@ -299,6 +313,7 @@ export const games: Game[] = [
   },
   {
     slug: 'chinese-checkers',
+    iosSoon: true,
     packageId: 'com.devapplications.damaschinas',
     category: 'board',
     released: '2026-09-03',
@@ -318,6 +333,7 @@ export const games: Game[] = [
   {
     slug: 'air-hockey',
     packageId: 'com.devapplications.airhockeyclassic',
+    appStoreId: '6838363206',
     category: 'arcade',
     released: '2026-08-05',
     downloads: '100+',
@@ -335,6 +351,7 @@ export const games: Game[] = [
   },
   {
     slug: 'minesweeper',
+    iosSoon: true,
     packageId: 'com.devapplications.buscaminasclasico',
     category: 'puzzle',
     released: '2026-07-23',
@@ -443,6 +460,7 @@ export const games: Game[] = [
   },
   {
     slug: 'arkanoid-classic',
+    iosSoon: true,
     packageId: 'com.devApplications.Arkanoidclasicfree',
     category: 'arcade',
     released: '2014-01-27',
@@ -481,6 +499,9 @@ export const games: Game[] = [
 ];
 
 export const playUrl = (g: Game) => `https://play.google.com/store/apps/details?id=${g.packageId}`;
+export const appStoreUrl = (g: Game) => (g.appStoreId ? `https://apps.apple.com/app/id${g.appStoreId}` : undefined);
+export const hasIos = (g: Game) => Boolean(g.appStoreId);
+export const iosSoon = (g: Game) => !g.appStoreId && Boolean(g.iosSoon);
 export const iconUrl = (g: Game) => `/images/games/${g.slug}/icon.webp`;
 
 /** Number of most recent releases flagged as new. */

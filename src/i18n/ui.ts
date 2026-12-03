@@ -100,6 +100,8 @@ const es = {
   game: {
     breadcrumbGames: 'Juegos',
     download: 'Descargar en Google Play',
+    downloadIos: 'Descargar en el App Store',
+    iosSoon: 'Próximamente en el App Store',
     downloads: 'descargas',
     ratings: 'valoraciones',
     released: 'Publicado',
@@ -116,6 +118,7 @@ const es = {
     } as Record<Category, string>,
     backToCatalog: 'Ver todos los juegos',
     metaTitle: '{title} para Android · DevApplications',
+    metaTitleIos: '{title} para Android e iPhone · DevApplications',
     screenshotAlt: 'Captura {n} de {title}',
   },
 };
@@ -188,6 +191,8 @@ const en: typeof es = {
   game: {
     breadcrumbGames: 'Games',
     download: 'Get it on Google Play',
+    downloadIos: 'Download on the App Store',
+    iosSoon: 'Coming soon to the App Store',
     downloads: 'downloads',
     ratings: 'ratings',
     released: 'Released',
@@ -204,6 +209,7 @@ const en: typeof es = {
     },
     backToCatalog: 'See all games',
     metaTitle: '{title} for Android · DevApplications',
+    metaTitleIos: '{title} for Android and iPhone · DevApplications',
     screenshotAlt: '{title} screenshot {n}',
   },
 };
