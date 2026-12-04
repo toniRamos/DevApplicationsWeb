@@ -52,8 +52,8 @@ export const games: Game[] = [
   },
   {
     slug: 'firework-cascade',
-    iosSoon: true,
     packageId: 'com.devapplications.fireworkcascade',
+    appStoreId: '6838242951',
     category: 'idle',
     released: '2026-11-06',
     downloads: '50+',
