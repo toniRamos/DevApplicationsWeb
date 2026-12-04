@@ -33,14 +33,8 @@ export function mobileApplication(game: Game, lang: Lang) {
     installUrl: playUrl(game),
     ...(hasIos(game) && { sameAs: [playUrl(game), appStoreUrl(game)] }),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
-    ...(game.rating && {
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: game.rating.value,
-        ratingCount: game.rating.count,
-        bestRating: 5,
-      },
-    }),
+    // No aggregateRating: the rating is Google Play's, not collected on this site, and Google's review
+    // snippet rules don't allow marking up ratings taken from another site (the chip on the page stays).
     author: { '@id': organization['@id'] },
     publisher: { '@id': organization['@id'] },
   };
