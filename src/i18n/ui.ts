@@ -33,9 +33,9 @@ export const categoryGenre: Record<Category, string[]> = {
 };
 
 const es = {
-  metaTitle: 'DevApplications · Puzles, juegos de mesa y arcade para Android',
+  metaTitle: 'DevApplications · Puzles, juegos de mesa y arcade para Android e iPhone',
   metaDescription:
-    'Estudio indie de Barcelona con {count} juegos para Android: buscaminas, sudoku asesino, mancala, damas chinas, air hockey, Arkanoid y más. Gratis, sin muros de pago ni sistemas de energía.',
+    'Estudio indie de Barcelona con {count} juegos para Android, y cada vez más en iPhone: buscaminas, sudoku asesino, mancala, damas chinas, air hockey, Arkanoid y más. Gratis, sin muros de pago ni sistemas de energía.',
   nav: { home: 'Inicio', games: 'Juegos', studio: 'Estudio', contact: 'Contacto' },
   switchTo: 'English',
   themeToggle: 'Cambiar tema claro/oscuro',
@@ -45,7 +45,7 @@ const es = {
     eyebrow: 'Estudio indie · Barcelona · desde {year}',
     title: 'Juegos de siempre,',
     titleMark: 'sin trampas.',
-    sub: 'Puzles, juegos de mesa y arcade para Android, hechos a mano en Barcelona. Se juegan gratis de principio a fin: sin muros de pago y sin energía que recargar.',
+    sub: 'Puzles, juegos de mesa y arcade para Android e iPhone, hechos a mano en Barcelona. Se juegan gratis de principio a fin: sin muros de pago y sin energía que recargar.',
     ctaGames: 'Ver los {count} juegos',
     ctaStudio: 'Sobre el estudio',
     latestAlt: 'Captura de {title}',
@@ -124,9 +124,9 @@ const es = {
 };
 
 const en: typeof es = {
-  metaTitle: 'DevApplications · Puzzles, board games and arcade for Android',
+  metaTitle: 'DevApplications · Puzzles, board games and arcade for Android and iPhone',
   metaDescription:
-    'Indie studio from Barcelona with {count} Android games: minesweeper, killer sudoku, mancala, chinese checkers, air hockey, Arkanoid and more. Free, no paywalls, no energy systems.',
+    'Indie studio from Barcelona with {count} games for Android, and more and more on iPhone: minesweeper, killer sudoku, mancala, chinese checkers, air hockey, Arkanoid and more. Free, no paywalls, no energy systems.',
   nav: { home: 'Home', games: 'Games', studio: 'Studio', contact: 'Contact' },
   switchTo: 'Español',
   themeToggle: 'Toggle light/dark theme',
@@ -136,7 +136,7 @@ const en: typeof es = {
     eyebrow: 'Indie studio · Barcelona · since {year}',
     title: 'Classic games,',
     titleMark: 'no tricks.',
-    sub: 'Puzzles, board games and arcade for Android, handmade in Barcelona. Free to play from start to finish: no paywalls, no energy to refill.',
+    sub: 'Puzzles, board games and arcade for Android and iPhone, handmade in Barcelona. Free to play from start to finish: no paywalls, no energy to refill.',
     ctaGames: 'See all {count} games',
     ctaStudio: 'About the studio',
     latestAlt: '{title} screenshot',
