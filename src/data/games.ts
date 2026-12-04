@@ -221,8 +221,8 @@ export const games: Game[] = [
   },
   {
     slug: 'shut-the-box',
-    iosSoon: true,
     packageId: 'com.devapplications.shutthebox',
+    appStoreId: '6838255963',
     category: 'board',
     released: '2026-09-22',
     downloads: '10+',
