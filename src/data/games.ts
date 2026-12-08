@@ -460,8 +460,8 @@ export const games: Game[] = [
   },
   {
     slug: 'arkanoid-classic',
-    iosSoon: true,
     packageId: 'com.devApplications.Arkanoidclasicfree',
+    appStoreId: '6838642312',
     category: 'arcade',
     released: '2014-01-27',
     downloads: '500,000+',
