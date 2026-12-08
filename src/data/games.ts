@@ -294,8 +294,8 @@ export const games: Game[] = [
   },
   {
     slug: 'mancala',
-    iosSoon: true,
     packageId: 'com.devapplications.mancala',
+    appStoreId: '6838362860',
     category: 'board',
     released: '2026-09-06',
     downloads: '50+',
