@@ -90,8 +90,8 @@ export const games: Game[] = [
   },
   {
     slug: 'bridges',
-    iosSoon: true,
     packageId: 'com.devapplications.puenteslogicos',
+    appStoreId: '6838362811',
     category: 'puzzle',
     released: '2026-10-16',
     downloads: '10+',
