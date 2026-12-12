@@ -100,10 +100,10 @@ export const games: Game[] = [
       en: 'Tap one kernel and set off a popcorn chain: a short-run incremental that ends among the stars.',
     },
     shots: [
-      { src: '/images/games/popcorn-cascade/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/popcorn-cascade/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/popcorn-cascade/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/popcorn-cascade/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/popcorn-cascade/shot-es-1.webp', width: 405, height: 720 },
@@ -125,10 +125,10 @@ export const games: Game[] = [
       en: 'Launch rockets, chain their sparks and grow run after run until the sky breaks.',
     },
     shots: [
-      { src: '/images/games/firework-cascade/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/firework-cascade/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/firework-cascade/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/firework-cascade/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/firework-cascade/shot-es-1.webp', width: 405, height: 720 },
@@ -225,10 +225,10 @@ export const games: Game[] = [
       en: 'Roll exploding dice, chain poker hands and upgrade between short runs that keep growing.',
     },
     shots: [
-      { src: '/images/games/dice-cascade/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/dice-cascade/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/dice-cascade/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/dice-cascade/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/dice-cascade/shot-es-1.webp', width: 405, height: 720 },
@@ -379,10 +379,10 @@ export const games: Game[] = [
       en: 'Kalah, Oware, Congklak and Sungka on wood: learn as you play, against the computer or a friend.',
     },
     shots: [
-      { src: '/images/games/mancala/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/mancala/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/mancala/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/mancala/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/mancala/shot-es-1.webp', width: 405, height: 720 },
@@ -404,10 +404,10 @@ export const games: Game[] = [
       en: 'Glass marbles on a wooden star: the 1892 classic, up to 6 players on one phone.',
     },
     shots: [
-      { src: '/images/games/chinese-checkers/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/chinese-checkers/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/chinese-checkers/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/chinese-checkers/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/chinese-checkers/shot-es-1.webp', width: 405, height: 720 },
@@ -429,10 +429,10 @@ export const games: Game[] = [
       en: 'Air hockey with 8 tournament rivals, penalty shootouts, corners worth double and 2-player mode.',
     },
     shots: [
-      { src: '/images/games/air-hockey/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/air-hockey/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/air-hockey/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/air-hockey/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/air-hockey/shot-es-1.webp', width: 405, height: 720 },
@@ -544,10 +544,10 @@ export const games: Game[] = [
       en: 'Backpack idle RPG: place and merge items while your hero auto-battles across 5 worlds.',
     },
     shots: [
-      { src: '/images/games/idle-backpack-survivor/shot-1.webp', width: 1280, height: 720 },
-      { src: '/images/games/idle-backpack-survivor/shot-2.webp', width: 1280, height: 720 },
-      { src: '/images/games/idle-backpack-survivor/shot-3.webp', width: 1280, height: 720 },
-      { src: '/images/games/idle-backpack-survivor/shot-4.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-en-1.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-en-2.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-en-3.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-en-4.webp', width: 1280, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/idle-backpack-survivor/shot-es-1.webp', width: 1280, height: 720 },
@@ -570,10 +570,10 @@ export const games: Game[] = [
       en: 'The classic brick breaker, with 400 levels and over half a million downloads.',
     },
     shots: [
-      { src: '/images/games/arkanoid-classic/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/arkanoid-classic/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/arkanoid-classic/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/arkanoid-classic/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/arkanoid-classic/shot-es-1.webp', width: 405, height: 720 },
@@ -594,10 +594,10 @@ export const games: Game[] = [
       en: 'Space bullet heaven: your weapons fire on their own while you dodge, combine and evolve them.',
     },
     shots: [
-      { src: '/images/games/infinite-dark/shot-1.webp', width: 405, height: 720 },
-      { src: '/images/games/infinite-dark/shot-2.webp', width: 405, height: 720 },
-      { src: '/images/games/infinite-dark/shot-3.webp', width: 405, height: 720 },
-      { src: '/images/games/infinite-dark/shot-4.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-en-1.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-en-2.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-en-3.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-en-4.webp', width: 405, height: 720 },
     ],
     shotsEs: [
       { src: '/images/games/infinite-dark/shot-es-1.webp', width: 405, height: 720 },
