@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { games, iconUrl, isNew, playUrl, type Category, type Game, type Lang } from '../data/games';
+import { games, iconUrl, isNew, playUrl, shotsFor, type Category, type Game, type Lang } from '../data/games';
 import { EMAIL, FOUNDED, categoryLabel, fill, routes, t } from '../i18n/ui';
 import { homeJsonLd } from '../lib/jsonld';
 
@@ -48,9 +48,9 @@ const isFeatured = (g: Game) => isNew(g) || Number(g.downloads.replace(/[^\d]/g,
       <a class="hero-show" href={routes.game(lang, latest)}>
         <div class="phone">
           <img
-            src={latest.shots[0].src}
-            width={latest.shots[0].width}
-            height={latest.shots[0].height}
+            src={shotsFor(latest, lang)[0].src}
+            width={shotsFor(latest, lang)[0].width}
+            height={shotsFor(latest, lang)[0].height}
             alt={fill(s.hero.latestAlt, { title: latest.title[lang] })}
             fetchpriority="high"
           />
@@ -96,9 +96,9 @@ const isFeatured = (g: Game) => isNew(g) || Number(g.downloads.replace(/[^\d]/g,
                 {isFeatured(game) && (
                   <img
                     class="card-shot"
-                    src={game.shots[0].src}
-                    width={game.shots[0].width}
-                    height={game.shots[0].height}
+                    src={shotsFor(game, lang)[0].src}
+                    width={shotsFor(game, lang)[0].width}
+                    height={shotsFor(game, lang)[0].height}
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -132,15 +132,15 @@ const isFeatured = (g: Game) => isNew(g) || Number(g.downloads.replace(/[^\d]/g,
           <div class="spot-actions">
             <img src={iconUrl(arkanoid)} alt="" width="512" height="512" loading="lazy" />
             <a class="btn btn-ink" href={routes.game(lang, arkanoid)}>{s.game.about}</a>
-            <a class="spot-play" href={playUrl(arkanoid)} target="_blank" rel="noreferrer">{s.game.download}</a>
+            <a class="spot-play" href={playUrl(arkanoid)} target="_blank" rel="noreferrer"><img src={`/images/badges/google-play-${lang}.png`} alt={s.game.download} height="44" /></a>
           </div>
         </div>
         <div class="spot-show">
           <div class="phone phone-tilt">
             <img
-              src={arkanoid.shots[0].src}
-              width={arkanoid.shots[0].width}
-              height={arkanoid.shots[0].height}
+              src={shotsFor(arkanoid, lang)[0].src}
+              width={shotsFor(arkanoid, lang)[0].width}
+              height={shotsFor(arkanoid, lang)[0].height}
               alt={fill(s.game.screenshotAlt, { n: 1, title: arkanoid.title[lang] })}
               loading="lazy"
             />
@@ -353,7 +353,8 @@ const isFeatured = (g: Game) => isNew(g) || Number(g.downloads.replace(/[^\d]/g,
   .spot-text { font-size: 18px; line-height: 1.55; max-width: 520px; }
   .spot-actions { display: flex; align-items: center; gap: 14px; margin-top: 8px; flex-wrap: wrap; }
   .spot-actions img { width: 56px; height: 56px; border-radius: 12px; }
-  .spot-play { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center; }
+  .spot-play { min-height: 44px; display: inline-flex; align-items: center; line-height: 0; }
+  .spot-play img { height: 44px; width: auto; }
   .spot-show { flex: 1 1 240px; display: flex; justify-content: center; }
   .phone-tilt { width: 230px; padding: 9px; border-radius: 36px; background: #0E0F13; transform: rotate(4deg); }
   .phone-tilt img { border-radius: 28px; }

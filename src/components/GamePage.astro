@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { appStoreUrl, games, hasIos, iconUrl, iosSoon, isNew, playUrl, type Game, type Lang } from '../data/games';
+import { androidSoon, appStoreUrl, games, hasAndroid, hasIos, iconUrl, iosSoon, isNew, playUrl, shotsFor, type Game, type Lang } from '../data/games';
 import { categoryLabel, fill, routes, t } from '../i18n/ui';
 import { descriptionSections } from '../lib/description';
 import { gameJsonLd } from '../lib/jsonld';
@@ -21,11 +21,13 @@ const released = new Date(game.released).toLocaleDateString(lang === 'es' ? 'es-
   month: 'long',
 });
 const home = routes.home(lang);
+const shots = shotsFor(game, lang);
+const metaTitle = !hasAndroid(game) ? s.game.metaTitleIosOnly : hasIos(game) ? s.game.metaTitleIos : s.game.metaTitle;
 ---
 
 <Layout
   lang={lang}
-  title={fill(hasIos(game) ? s.game.metaTitleIos : s.game.metaTitle, { title })}
+  title={fill(metaTitle, { title })}
   description={game.short[lang]}
   alternates={{ es: routes.game('es', game), en: routes.game('en', game) }}
   ogImage={{ src: iconUrl(game), width: 512, height: 512, alt: title }}
@@ -56,16 +58,18 @@ const home = routes.home(lang);
           <p class="head-short muted">{game.short[lang]}</p>
         </div>
         <div class="head-cta">
-          <a class="btn btn-primary btn-big" href={playUrl(game)} target="_blank" rel="noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17c0 .6.7 1 1.2.7l14.6-8.5c.5-.3.5-1.1 0-1.4L6.2 2.8C5.7 2.5 5 2.9 5 3.5z" /></svg>
-            {s.game.download}
-          </a>
+          {hasAndroid(game) && (
+            <a class="store-badge" href={playUrl(game)} target="_blank" rel="noreferrer">
+              <img src={`/images/badges/google-play-${lang}.png`} alt={s.game.download} height="56" />
+            </a>
+          )}
           {hasIos(game) && (
             <a class="appstore-badge" href={appStoreUrl(game)} target="_blank" rel="noreferrer">
               <img src={`/images/badges/app-store-${lang}.svg`} alt={s.game.downloadIos} width="168" height="56" />
             </a>
           )}
           {iosSoon(game) && <span class="btn btn-big btn-ios btn-soon">{s.game.iosSoon}</span>}
+          {androidSoon(game) && <span class="btn btn-big btn-ios btn-soon">{s.game.androidSoon}</span>}
           <span class="muted head-note">{s.game.freeNote}</span>
         </div>
       </div>
@@ -75,7 +79,7 @@ const home = routes.home(lang);
     <section class="shots-band" aria-label={s.game.screenshots}>
       <div class="container">
         <div class="shots" tabindex="0" aria-label={fill(s.game.shotsHint, { title })}>
-          {game.shots.map((shot, i) => (
+          {shots.map((shot, i) => (
             <img
               src={shot.src}
               width={shot.width}
@@ -181,6 +185,9 @@ const home = routes.home(lang);
   /* Apple's official badge, unmodified: no recolouring, no hover effect, at least 40 px tall. */
   .appstore-badge { align-self: center; display: block; line-height: 0; }
   .appstore-badge img { height: 56px; width: auto; }
+  /* Google Play's official badge (play.google.com/intl/en_us/badges), unmodified but for its transparent margin. */
+  .store-badge { align-self: center; display: block; line-height: 0; }
+  .store-badge img { height: 56px; width: auto; }
   .btn-soon, .btn-soon:hover { border-style: dashed; color: var(--fg-2); border-color: var(--fg-2); background: transparent; transform: none; cursor: default; }
   .head-note { font-size: 14px; text-align: center; }
 

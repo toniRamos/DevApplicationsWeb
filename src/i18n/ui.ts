@@ -35,7 +35,7 @@ export const categoryGenre: Record<Category, string[]> = {
 const es = {
   metaTitle: 'DevApplications · Puzles, juegos de mesa y arcade para Android e iPhone',
   metaDescription:
-    'Estudio indie de Barcelona con {count} juegos para Android, y cada vez más en iPhone: buscaminas, sudoku asesino, mancala, damas chinas, air hockey, Arkanoid y más. Gratis, sin muros de pago ni sistemas de energía.',
+    'Estudio indie de Barcelona con {count} juegos para Android e iPhone: buscaminas, sudoku asesino, mancala, damas chinas, air hockey, Arkanoid y más. Gratis, sin muros de pago ni sistemas de energía.',
   nav: { home: 'Inicio', games: 'Juegos', studio: 'Estudio', contact: 'Contacto' },
   switchTo: 'English',
   themeToggle: 'Cambiar tema claro/oscuro',
@@ -102,6 +102,7 @@ const es = {
     download: 'Descargar en Google Play',
     downloadIos: 'Descargar en el App Store',
     iosSoon: 'Próximamente en el App Store',
+    androidSoon: 'Próximamente en Google Play',
     downloads: 'descargas',
     ratings: 'valoraciones',
     released: 'Publicado',
@@ -119,6 +120,7 @@ const es = {
     backToCatalog: 'Ver todos los juegos',
     metaTitle: '{title} para Android · DevApplications',
     metaTitleIos: '{title} para Android e iPhone · DevApplications',
+    metaTitleIosOnly: '{title} para iPhone · DevApplications',
     screenshotAlt: 'Captura {n} de {title}',
   },
 };
@@ -126,7 +128,7 @@ const es = {
 const en: typeof es = {
   metaTitle: 'DevApplications · Puzzles, board games and arcade for Android and iPhone',
   metaDescription:
-    'Indie studio from Barcelona with {count} games for Android, and more and more on iPhone: minesweeper, killer sudoku, mancala, chinese checkers, air hockey, Arkanoid and more. Free, no paywalls, no energy systems.',
+    'Indie studio from Barcelona with {count} games for Android and iPhone: minesweeper, killer sudoku, mancala, chinese checkers, air hockey, Arkanoid and more. Free, no paywalls, no energy systems.',
   nav: { home: 'Home', games: 'Games', studio: 'Studio', contact: 'Contact' },
   switchTo: 'Español',
   themeToggle: 'Toggle light/dark theme',
@@ -193,6 +195,7 @@ const en: typeof es = {
     download: 'Get it on Google Play',
     downloadIos: 'Download on the App Store',
     iosSoon: 'Coming soon to the App Store',
+    androidSoon: 'Coming soon to Google Play',
     downloads: 'downloads',
     ratings: 'ratings',
     released: 'Released',
@@ -210,6 +213,7 @@ const en: typeof es = {
     backToCatalog: 'See all games',
     metaTitle: '{title} for Android · DevApplications',
     metaTitleIos: '{title} for Android and iPhone · DevApplications',
+    metaTitleIosOnly: '{title} for iPhone · DevApplications',
     screenshotAlt: '{title} screenshot {n}',
   },
 };

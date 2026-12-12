@@ -15,7 +15,7 @@ export interface Game {
   slug: string;
   packageId: string;
   category: Category;
-  /** First release on Google Play (YYYY-MM-DD). */
+  /** First release (YYYY-MM-DD): on Google Play, or on the App Store for a game that is not on Android yet. */
   released: string;
   /** Install bucket shown on Google Play. */
   downloads: string;
@@ -25,12 +25,68 @@ export interface Game {
   appStoreId?: string;
   /** On its way to the App Store (sent to Apple, not live yet): the page says "coming soon" without a link. */
   iosSoon?: boolean;
+  /** Not on Google Play yet (iPhone first): the page says "coming soon to Google Play" without a link. */
+  androidSoon?: boolean;
   title: Record<Lang, string>;
   short: Record<Lang, string>;
   shots: Screenshot[];
+  /** Spanish screenshots, when the game's captions are localized; the English ones otherwise. */
+  shotsEs?: Screenshot[];
 }
 
 export const games: Game[] = [
+  {
+    slug: 'garden-cascade',
+    packageId: 'com.devapplications.gardencascade',
+    appStoreId: '6839657235',
+    androidSoon: true,
+    category: 'idle',
+    released: '2026-12-11',
+    downloads: '0+',
+    title: { es: 'Garden Cascade: Farm Days', en: 'Garden Cascade: Farm Days' },
+    short: {
+      es: 'Un huerto incremental y tranquilo por jornadas cortas: cava, riega y cosecha en cadena.',
+      en: 'A slow incremental vegetable garden played in short days: dig, water and harvest in chains.',
+    },
+    shots: [
+      { src: '/images/games/garden-cascade/shot-1.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-2.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-3.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-4.webp', width: 405, height: 880 },
+    ],
+    shotsEs: [
+      { src: '/images/games/garden-cascade/shot-es-1.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-es-2.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-es-3.webp', width: 405, height: 880 },
+      { src: '/images/games/garden-cascade/shot-es-4.webp', width: 405, height: 880 },
+    ],
+  },
+  {
+    slug: 'pixel-cascade',
+    packageId: 'com.devapplications.pixelcascade',
+    appStoreId: '6845110067',
+    androidSoon: true,
+    category: 'idle',
+    released: '2026-12-10',
+    downloads: '0+',
+    title: { es: 'Pixel Cascade', en: 'Pixel Cascade' },
+    short: {
+      es: 'Excava con bolas que rebotan: rompe bloques de píxeles y encuentra el tesoro enterrado.',
+      en: 'Dig with bouncing balls: break pixel blocks and find the buried treasure.',
+    },
+    shots: [
+      { src: '/images/games/pixel-cascade/shot-1.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-2.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-3.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-4.webp', width: 405, height: 878 },
+    ],
+    shotsEs: [
+      { src: '/images/games/pixel-cascade/shot-es-1.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-es-2.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-es-3.webp', width: 405, height: 878 },
+      { src: '/images/games/pixel-cascade/shot-es-4.webp', width: 405, height: 878 },
+    ],
+  },
   {
     slug: 'popcorn-cascade',
     iosSoon: true,
@@ -502,6 +558,9 @@ export const playUrl = (g: Game) => `https://play.google.com/store/apps/details?
 export const appStoreUrl = (g: Game) => (g.appStoreId ? `https://apps.apple.com/app/id${g.appStoreId}` : undefined);
 export const hasIos = (g: Game) => Boolean(g.appStoreId);
 export const iosSoon = (g: Game) => !g.appStoreId && Boolean(g.iosSoon);
+export const hasAndroid = (g: Game) => !g.androidSoon;
+export const androidSoon = (g: Game) => Boolean(g.androidSoon);
+export const shotsFor = (g: Game, lang: Lang) => (lang === 'es' && g.shotsEs ? g.shotsEs : g.shots);
 export const iconUrl = (g: Game) => `/images/games/${g.slug}/icon.webp`;
 
 /** Number of most recent releases flagged as new. */
