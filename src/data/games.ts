@@ -155,6 +155,12 @@ export const games: Game[] = [
       { src: '/images/games/farkle/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/farkle/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/farkle/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/farkle/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/farkle/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/farkle/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'bridges',
@@ -174,6 +180,12 @@ export const games: Game[] = [
       { src: '/images/games/bridges/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/bridges/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/bridges/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/bridges/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/bridges/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/bridges/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: '15-puzzle',
@@ -192,6 +204,12 @@ export const games: Game[] = [
       { src: '/images/games/15-puzzle/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/15-puzzle/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/15-puzzle/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/15-puzzle/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/15-puzzle/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/15-puzzle/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/15-puzzle/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -260,6 +278,12 @@ export const games: Game[] = [
       { src: '/images/games/tents-and-trees/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/tents-and-trees/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/tents-and-trees/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/tents-and-trees/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/tents-and-trees/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/tents-and-trees/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'killer-sudoku',
@@ -279,6 +303,12 @@ export const games: Game[] = [
       { src: '/images/games/killer-sudoku/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/killer-sudoku/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/killer-sudoku/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/killer-sudoku/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/killer-sudoku/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/killer-sudoku/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'hanoi-tower',
@@ -296,6 +326,12 @@ export const games: Game[] = [
       { src: '/images/games/hanoi-tower/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/hanoi-tower/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/hanoi-tower/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/hanoi-tower/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/hanoi-tower/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/hanoi-tower/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/hanoi-tower/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -316,6 +352,12 @@ export const games: Game[] = [
       { src: '/images/games/shut-the-box/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/shut-the-box/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/shut-the-box/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/shut-the-box/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/shut-the-box/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/shut-the-box/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'bagh-chal',
@@ -333,6 +375,12 @@ export const games: Game[] = [
       { src: '/images/games/bagh-chal/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/bagh-chal/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/bagh-chal/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/bagh-chal/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/bagh-chal/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/bagh-chal/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/bagh-chal/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -352,6 +400,12 @@ export const games: Game[] = [
       { src: '/images/games/vexillology/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/vexillology/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/vexillology/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/vexillology/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/vexillology/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/vexillology/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'hitori',
@@ -369,6 +423,12 @@ export const games: Game[] = [
       { src: '/images/games/hitori/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/hitori/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/hitori/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/hitori/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/hitori/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/hitori/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/hitori/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -463,6 +523,12 @@ export const games: Game[] = [
       { src: '/images/games/minesweeper/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/minesweeper/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/minesweeper/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/minesweeper/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/minesweeper/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/minesweeper/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/minesweeper/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
