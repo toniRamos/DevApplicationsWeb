@@ -211,6 +211,11 @@ export const games: Game[] = [
       { src: '/images/games/marble-solitaire/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/marble-solitaire/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/marble-solitaire/shot-4.webp', width: 405, height: 720 },
+    ],    shotsEs: [
+      { src: '/images/games/marble-solitaire/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/marble-solitaire/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/marble-solitaire/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/marble-solitaire/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
