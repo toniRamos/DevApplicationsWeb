@@ -105,6 +105,12 @@ export const games: Game[] = [
       { src: '/images/games/popcorn-cascade/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/popcorn-cascade/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/popcorn-cascade/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/popcorn-cascade/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'firework-cascade',
@@ -123,6 +129,12 @@ export const games: Game[] = [
       { src: '/images/games/firework-cascade/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/firework-cascade/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/firework-cascade/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/firework-cascade/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/firework-cascade/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -217,6 +229,12 @@ export const games: Game[] = [
       { src: '/images/games/dice-cascade/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/dice-cascade/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/dice-cascade/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/dice-cascade/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/dice-cascade/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -366,6 +384,12 @@ export const games: Game[] = [
       { src: '/images/games/mancala/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/mancala/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/mancala/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/mancala/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'chinese-checkers',
@@ -385,6 +409,12 @@ export const games: Game[] = [
       { src: '/images/games/chinese-checkers/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/chinese-checkers/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/chinese-checkers/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/chinese-checkers/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'air-hockey',
@@ -403,6 +433,12 @@ export const games: Game[] = [
       { src: '/images/games/air-hockey/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/air-hockey/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/air-hockey/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/air-hockey/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/air-hockey/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
   {
@@ -513,6 +549,12 @@ export const games: Game[] = [
       { src: '/images/games/idle-backpack-survivor/shot-3.webp', width: 1280, height: 720 },
       { src: '/images/games/idle-backpack-survivor/shot-4.webp', width: 1280, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/idle-backpack-survivor/shot-es-1.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-es-2.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-es-3.webp', width: 1280, height: 720 },
+      { src: '/images/games/idle-backpack-survivor/shot-es-4.webp', width: 1280, height: 720 },
+    ],
   },
   {
     slug: 'arkanoid-classic',
@@ -533,6 +575,12 @@ export const games: Game[] = [
       { src: '/images/games/arkanoid-classic/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/arkanoid-classic/shot-4.webp', width: 405, height: 720 },
     ],
+    shotsEs: [
+      { src: '/images/games/arkanoid-classic/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/arkanoid-classic/shot-es-4.webp', width: 405, height: 720 },
+    ],
   },
   {
     slug: 'infinite-dark',
@@ -550,6 +598,12 @@ export const games: Game[] = [
       { src: '/images/games/infinite-dark/shot-2.webp', width: 405, height: 720 },
       { src: '/images/games/infinite-dark/shot-3.webp', width: 405, height: 720 },
       { src: '/images/games/infinite-dark/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/infinite-dark/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/infinite-dark/shot-es-4.webp', width: 405, height: 720 },
     ],
   },
 ];
