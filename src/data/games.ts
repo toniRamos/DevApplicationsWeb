@@ -239,6 +239,7 @@ export const games: Game[] = [
   {
     slug: 'dice-cascade',
     packageId: 'com.devapplications.dicecascade',
+    iosSoon: true,
     category: 'idle',
     released: '2026-10-15',
     downloads: '500+',
