@@ -65,7 +65,6 @@ export const games: Game[] = [
     slug: 'pixel-cascade',
     packageId: 'com.devapplications.pixelcascade',
     appStoreId: '6845110067',
-    androidSoon: true,
     category: 'idle',
     released: '2026-12-10',
     downloads: '0+',
