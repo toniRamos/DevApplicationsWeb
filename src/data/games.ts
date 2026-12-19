@@ -39,7 +39,6 @@ export const games: Game[] = [
     slug: 'garden-cascade',
     packageId: 'com.devapplications.gardencascade',
     appStoreId: '6839657235',
-    androidSoon: true,
     category: 'idle',
     released: '2026-12-11',
     downloads: '0+',
