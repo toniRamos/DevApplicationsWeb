@@ -15,7 +15,8 @@ export interface Game {
   slug: string;
   packageId: string;
   category: Category;
-  /** First release (YYYY-MM-DD): on Google Play, or on the App Store for a game that is not on Android yet. */
+  /** First release (YYYY-MM-DD): on Google Play, or on the App Store for a game that is not on Android yet; for a game on
+   *  neither store yet (`upcoming`), the planned launch day. */
   released: string;
   /** Install bucket shown on Google Play. */
   downloads: string;
@@ -35,6 +36,32 @@ export interface Game {
 }
 
 export const games: Game[] = [
+  {
+    slug: 'black-hole-cascade',
+    packageId: 'com.devapplications.blackholecascade',
+    iosSoon: true,
+    androidSoon: true,
+    category: 'idle',
+    released: '2027-01-15',
+    downloads: '0+',
+    title: { es: 'Black Hole Cascade', en: 'Black Hole Cascade' },
+    short: {
+      es: 'Un agujero negro incremental: traga lo que cabe, rompe lo demás y colapsa el universo.',
+      en: 'An incremental black hole: swallow what fits, smash what doesn\'t and collapse the universe.',
+    },
+    shots: [
+      { src: '/images/games/black-hole-cascade/shot-1.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-2.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-3.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-4.webp', width: 405, height: 720 },
+    ],
+    shotsEs: [
+      { src: '/images/games/black-hole-cascade/shot-es-1.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-es-2.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-es-3.webp', width: 405, height: 720 },
+      { src: '/images/games/black-hole-cascade/shot-es-4.webp', width: 405, height: 720 },
+    ],
+  },
   {
     slug: 'garden-cascade',
     packageId: 'com.devapplications.gardencascade',
@@ -684,6 +711,8 @@ export const hasIos = (g: Game) => Boolean(g.appStoreId);
 export const iosSoon = (g: Game) => !g.appStoreId && Boolean(g.iosSoon);
 export const hasAndroid = (g: Game) => !g.androidSoon;
 export const androidSoon = (g: Game) => Boolean(g.androidSoon);
+/** Announced but on neither store yet: the page shows the launch day and no store link. */
+export const upcoming = (g: Game) => androidSoon(g) && iosSoon(g);
 export const shotsFor = (g: Game, lang: Lang) => (lang === 'es' && g.shotsEs ? g.shotsEs : g.shots);
 export const iconUrl = (g: Game) => `/images/games/${g.slug}/icon.webp`;
 

@@ -1,4 +1,4 @@
-import { appStoreUrl, games, hasAndroid, hasIos, iconUrl, playUrl, shotsFor, type Game, type Lang } from '../data/games';
+import { appStoreUrl, games, hasAndroid, hasIos, iconUrl, playUrl, shotsFor, upcoming, type Game, type Lang } from '../data/games';
 import { categoryGenre, EMAIL, FOUNDED, PLAY_DEVELOPER_URL, routes, SITE_URL, t } from '../i18n/ui';
 
 const abs = (path: string) => `${SITE_URL}${path}`;
@@ -25,10 +25,10 @@ export function mobileApplication(game: Game, lang: Lang) {
     url: abs(routes.game(lang, game)),
     image: abs(iconUrl(game)),
     screenshot: shotsFor(game, lang).map((s) => abs(s.src)),
-    operatingSystem: !hasAndroid(game) ? 'iOS' : hasIos(game) ? 'Android, iOS' : 'Android',
+    operatingSystem: upcoming(game) ? 'Android, iOS' : !hasAndroid(game) ? 'iOS' : hasIos(game) ? 'Android, iOS' : 'Android',
     applicationCategory: 'GameApplication',
     genre: categoryGenre[game.category],
-    datePublished: game.released,
+    ...(!upcoming(game) && { datePublished: game.released }),
     inLanguage: lang,
     installUrl: hasAndroid(game) ? playUrl(game) : appStoreUrl(game),
     ...(hasAndroid(game) && hasIos(game) && { sameAs: [playUrl(game), appStoreUrl(game)] }),

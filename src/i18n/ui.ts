@@ -103,6 +103,7 @@ const es = {
     downloadIos: 'Descargar en el App Store',
     iosSoon: 'Próximamente en el App Store',
     androidSoon: 'Próximamente en Google Play',
+    arrives: 'Llega el',
     downloads: 'descargas',
     ratings: 'valoraciones',
     released: 'Publicado',
@@ -121,6 +122,7 @@ const es = {
     metaTitle: '{title} para Android · DevApplications',
     metaTitleIos: '{title} para Android e iPhone · DevApplications',
     metaTitleIosOnly: '{title} para iPhone · DevApplications',
+    metaTitleSoon: '{title}, pronto en Android e iPhone · DevApplications',
     screenshotAlt: 'Captura {n} de {title}',
   },
 };
@@ -196,6 +198,7 @@ const en: typeof es = {
     downloadIos: 'Download on the App Store',
     iosSoon: 'Coming soon to the App Store',
     androidSoon: 'Coming soon to Google Play',
+    arrives: 'Out on',
     downloads: 'downloads',
     ratings: 'ratings',
     released: 'Released',
@@ -214,6 +217,7 @@ const en: typeof es = {
     metaTitle: '{title} for Android · DevApplications',
     metaTitleIos: '{title} for Android and iPhone · DevApplications',
     metaTitleIosOnly: '{title} for iPhone · DevApplications',
+    metaTitleSoon: '{title}, coming soon to Android and iPhone · DevApplications',
     screenshotAlt: '{title} screenshot {n}',
   },
 };

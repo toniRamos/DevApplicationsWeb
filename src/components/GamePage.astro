@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { androidSoon, appStoreUrl, games, hasAndroid, hasIos, iconUrl, iosSoon, isNew, playUrl, shotsFor, type Game, type Lang } from '../data/games';
+import { androidSoon, appStoreUrl, games, hasAndroid, hasIos, iconUrl, iosSoon, isNew, playUrl, shotsFor, upcoming, type Game, type Lang } from '../data/games';
 import { categoryLabel, fill, routes, t } from '../i18n/ui';
 import { descriptionSections } from '../lib/description';
 import { gameJsonLd } from '../lib/jsonld';
@@ -19,10 +19,11 @@ const related = games.filter((g) => g.category === game.category && g.slug !== g
 const released = new Date(game.released).toLocaleDateString(lang === 'es' ? 'es-ES' : 'en-GB', {
   year: 'numeric',
   month: 'long',
+  ...(upcoming(game) && { day: 'numeric' }),
 });
 const home = routes.home(lang);
 const shots = shotsFor(game, lang);
-const metaTitle = !hasAndroid(game) ? s.game.metaTitleIosOnly : hasIos(game) ? s.game.metaTitleIos : s.game.metaTitle;
+const metaTitle = upcoming(game) ? s.game.metaTitleSoon : !hasAndroid(game) ? s.game.metaTitleIosOnly : hasIos(game) ? s.game.metaTitleIos : s.game.metaTitle;
 ---
 
 <Layout
@@ -52,7 +53,7 @@ const metaTitle = !hasAndroid(game) ? s.game.metaTitleIosOnly : hasIos(game) ? s
             {game.rating && (
               <span class="chip">{game.rating.value.toLocaleString(lang)}★ · {game.rating.count.toLocaleString(lang)} {s.game.ratings}</span>
             )}
-            <span class="chip">{s.game.released} {released}</span>
+            <span class="chip">{upcoming(game) ? s.game.arrives : s.game.released} {released}</span>
           </div>
           <h1 class="display head-title">{title}</h1>
           <p class="head-short muted">{game.short[lang]}</p>
