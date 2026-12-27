@@ -28,6 +28,8 @@ export interface Game {
   iosSoon?: boolean;
   /** Not on Google Play yet (iPhone first): the page says "coming soon to Google Play" without a link. */
   androidSoon?: boolean;
+  /** With `androidSoon`: Google Play pre-registration is open, so the "coming soon" button links to the Play page. */
+  preregister?: boolean;
   title: Record<Lang, string>;
   short: Record<Lang, string>;
   shots: Screenshot[];
@@ -41,6 +43,7 @@ export const games: Game[] = [
     packageId: 'com.devapplications.blackholecascade',
     iosSoon: true,
     androidSoon: true,
+    preregister: true,
     category: 'idle',
     released: '2027-01-15',
     downloads: '0+',

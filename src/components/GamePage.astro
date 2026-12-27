@@ -70,7 +70,8 @@ const metaTitle = upcoming(game) ? s.game.metaTitleSoon : !hasAndroid(game) ? s.
             </a>
           )}
           {iosSoon(game) && <span class="btn btn-big btn-ios btn-soon">{s.game.iosSoon}</span>}
-          {androidSoon(game) && <span class="btn btn-big btn-ios btn-soon">{s.game.androidSoon}</span>}
+          {androidSoon(game) && game.preregister && <a class="btn btn-big btn-ios" href={playUrl(game)} target="_blank" rel="noreferrer">{s.game.preregister}</a>}
+          {androidSoon(game) && !game.preregister && <span class="btn btn-big btn-ios btn-soon">{s.game.androidSoon}</span>}
           <span class="muted head-note">{s.game.freeNote}</span>
         </div>
       </div>
