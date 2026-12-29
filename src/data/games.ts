@@ -444,8 +444,8 @@ export const games: Game[] = [
     downloads: '10+',
     title: { es: 'Hitori - Puzzle de Lógica', en: 'Hitori - Logic Puzzle' },
     short: {
-      es: 'Sombrea casillas hasta que ningún número se repita. Pura deducción, nunca adivinar.',
-      en: 'Shade cells until no number repeats. Pure deduction, never guessing.',
+      es: 'Sombrea casillas hasta que ningún número se repita. Una sola solución, y pistas que explican cada paso.',
+      en: 'Shade cells until no number repeats. One solution, and hints that explain each step.',
     },
     shots: [
       { src: '/images/games/hitori/shot-1.webp', width: 405, height: 720 },
