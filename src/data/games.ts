@@ -167,8 +167,8 @@ export const games: Game[] = [
   },
   {
     slug: 'farkle',
-    iosSoon: true,
     packageId: 'com.devapplications.farkle',
+    appStoreId: '6838375369',
     category: 'board',
     released: '2026-10-16',
     downloads: '100+',
@@ -242,8 +242,8 @@ export const games: Game[] = [
   },
   {
     slug: 'marble-solitaire',
-    iosSoon: true,
     packageId: 'com.devapplications.senku',
+    appStoreId: '6840296034',
     category: 'puzzle',
     released: '2026-10-16',
     downloads: '5+',
@@ -291,8 +291,8 @@ export const games: Game[] = [
   },
   {
     slug: 'tents-and-trees',
-    iosSoon: true,
     packageId: 'com.devapplications.tentsandtrees',
+    appStoreId: '6840295877',
     category: 'puzzle',
     released: '2026-10-06',
     downloads: '1+',
@@ -341,6 +341,7 @@ export const games: Game[] = [
   },
   {
     slug: 'hanoi-tower',
+    iosSoon: true,
     packageId: 'com.devapplications.hanoi',
     category: 'puzzle',
     released: '2026-09-25',
@@ -390,6 +391,7 @@ export const games: Game[] = [
   },
   {
     slug: 'bagh-chal',
+    iosSoon: true,
     packageId: 'com.devapplications.baghchal',
     category: 'board',
     released: '2026-09-22',
@@ -414,6 +416,7 @@ export const games: Game[] = [
   },
   {
     slug: 'vexillology',
+    iosSoon: true,
     packageId: 'com.devapplications.vexilologia',
     category: 'puzzle',
     released: '2026-09-10',
@@ -438,6 +441,7 @@ export const games: Game[] = [
   },
   {
     slug: 'hitori',
+    iosSoon: true,
     packageId: 'com.devapplications.hitori',
     category: 'puzzle',
     released: '2026-09-08',
@@ -562,6 +566,7 @@ export const games: Game[] = [
   },
   {
     slug: 'bullet-hell-starhail',
+    iosSoon: true,
     packageId: 'com.devApplications.starhail',
     category: 'arcade',
     released: '2026-06-22',
@@ -580,6 +585,7 @@ export const games: Game[] = [
   },
   {
     slug: 'idle-brick-breaker',
+    iosSoon: true,
     packageId: 'com.devapplications.idlebrickbreaker',
     category: 'idle',
     released: '2026-06-16',
@@ -616,6 +622,7 @@ export const games: Game[] = [
   },
   {
     slug: 'geometry-smash',
+    iosSoon: true,
     packageId: 'com.DevApplications.GeometrySmash',
     category: 'arcade',
     released: '2026-05-07',
@@ -634,6 +641,7 @@ export const games: Game[] = [
   },
   {
     slug: 'idle-backpack-survivor',
+    iosSoon: true,
     packageId: 'com.devApplications.IdleBackpackSurvivor',
     category: 'idle',
     released: '2026-04-30',
@@ -684,6 +692,7 @@ export const games: Game[] = [
   },
   {
     slug: 'infinite-dark',
+    iosSoon: true,
     packageId: 'com.devapplications.infiniteDark',
     category: 'arcade',
     released: '2026-03-02',
