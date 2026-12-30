@@ -641,8 +641,8 @@ export const games: Game[] = [
   },
   {
     slug: 'idle-backpack-survivor',
-    iosSoon: true,
     packageId: 'com.devApplications.IdleBackpackSurvivor',
+    appStoreId: '6853224810',
     category: 'idle',
     released: '2026-04-30',
     downloads: '100+',
@@ -692,8 +692,8 @@ export const games: Game[] = [
   },
   {
     slug: 'infinite-dark',
-    iosSoon: true,
     packageId: 'com.devapplications.infiniteDark',
+    appStoreId: '6853225068',
     category: 'arcade',
     released: '2026-03-02',
     downloads: '50+',
