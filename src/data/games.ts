@@ -316,8 +316,8 @@ export const games: Game[] = [
   },
   {
     slug: 'killer-sudoku',
-    iosSoon: true,
     packageId: 'com.devapplications.killersudoku',
+    appStoreId: '6840295740',
     category: 'puzzle',
     released: '2026-10-06',
     downloads: '1+',
@@ -541,8 +541,8 @@ export const games: Game[] = [
   },
   {
     slug: 'minesweeper',
-    iosSoon: true,
     packageId: 'com.devapplications.buscaminasclasico',
+    appStoreId: '6840295924',
     category: 'puzzle',
     released: '2026-07-23',
     downloads: '10+',
