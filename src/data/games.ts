@@ -491,8 +491,8 @@ export const games: Game[] = [
   },
   {
     slug: 'chinese-checkers',
-    iosSoon: true,
     packageId: 'com.devapplications.damaschinas',
+    appStoreId: '6840295889',
     category: 'board',
     released: '2026-09-03',
     downloads: '100+',
